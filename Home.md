@@ -24,7 +24,9 @@
   <img src="https://github.com/FundComputacionles-P-Oct22-Feb23/consulta01-2bim-Soffivp/blob/main/mac.jpg" width="809" height="300">
 </picture>
 
-### Para la investigación de sus versiones se involucró las siguientes fuentes bibliograficas.
+## Bibliografía
+
+### Para la investigación de sus versiones se involucró las siguientes fuentes bibliográficas.
 - https://www.campusmvp.es/recursos/post/La-evolucion-de-Windows-de-Windows-1-a-Windows-10.aspx
 * https://miracomosehace.com/cuantas-versiones-sistema-operativo-windows-microsoft-existen/
 + https://omega2001.es/la-evolucion-de-windows-1985-2021/
