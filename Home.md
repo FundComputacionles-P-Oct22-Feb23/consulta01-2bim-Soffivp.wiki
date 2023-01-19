@@ -12,7 +12,7 @@
   <img src="https://github.com/FundComputacionles-P-Oct22-Feb23/consulta01-2bim-Soffivp/blob/main/debian.png" width="1009" height="300">
 </picture>
 
-## [Ubuntu](vhttps://github.com/FundComputacionles-P-Oct22-Feb23/consulta01-2bim-Soffivp/wiki/GNU-Linux-Ubuntu)
+## [Ubuntu](https://github.com/FundComputacionles-P-Oct22-Feb23/consulta01-2bim-Soffivp/wiki/GNU-Linux-Ubuntu)
 
 <picture>
   <img src="https://github.com/FundComputacionles-P-Oct22-Feb23/consulta01-2bim-Soffivp/blob/main/Ubuntu.png" width="809" height="300">
