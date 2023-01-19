@@ -1,6 +1,7 @@
 # Diferentes versiones de Windows, Debian, Ubuntu, MacOs
 *Existen algunos sistemas operativos desde el inicio de las computadoras estos han ido evolucionando, en las proximas páginas se detallan las versiones de algunos sistemas operativos como son:*
-## Windows
+## [WINDOWS](https://github.com/FundComputacionles-P-Oct22-Feb23/consulta01-2bim-Soffivp/wiki/WINDOWS)
+
 <picture>
   <img src="https://github.com/FundComputacionles-P-Oct22-Feb23/consulta01-2bim-Soffivp/blob/main/windows.jpg" width="1009" height="300">
 </picture>
