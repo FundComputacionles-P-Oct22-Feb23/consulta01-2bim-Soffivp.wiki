@@ -6,19 +6,19 @@
   <img src="https://github.com/FundComputacionles-P-Oct22-Feb23/consulta01-2bim-Soffivp/blob/main/windows.jpg" width="1009" height="300">
 </picture>
 
-## Debian
+## [Debian](https://github.com/FundComputacionles-P-Oct22-Feb23/consulta01-2bim-Soffivp/wiki/GNU-Linux-Debian)
 
 <picture>
   <img src="https://github.com/FundComputacionles-P-Oct22-Feb23/consulta01-2bim-Soffivp/blob/main/debian.png" width="1009" height="300">
 </picture>
 
-## Ubuntu
+## [Ubuntu](vhttps://github.com/FundComputacionles-P-Oct22-Feb23/consulta01-2bim-Soffivp/wiki/GNU-Linux-Ubuntu)
 
 <picture>
   <img src="https://github.com/FundComputacionles-P-Oct22-Feb23/consulta01-2bim-Soffivp/blob/main/Ubuntu.png" width="809" height="300">
 </picture>
 
-## MacOs
+## [MacOS](https://github.com/FundComputacionles-P-Oct22-Feb23/consulta01-2bim-Soffivp/wiki/MacOs)
 
 <picture>
   <img src="https://github.com/FundComputacionles-P-Oct22-Feb23/consulta01-2bim-Soffivp/blob/main/mac.jpg" width="809" height="300">
